@@ -553,6 +553,94 @@ body.theme-macos .screenshot-stage {
     line-height: 1.5;
 }
 
+/* Embedded Demo Video Showcase */
+.video-figure {
+    margin: 1.75rem auto 2rem;
+    max-width: 100%;
+}
+
+.video-stage {
+    padding: 10px;
+    border-radius: 18px;
+    background: linear-gradient(155deg, rgba(21, 32, 46, 0.78), rgba(11, 17, 26, 0.92));
+    border: 1px solid var(--clr-glass-border);
+    box-shadow:
+        0 20px 44px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition: border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.video-stage:hover {
+    border-color: var(--article-accent-border);
+    box-shadow:
+        0 24px 52px rgba(0, 0, 0, 0.52),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+body.theme-macos .video-stage {
+    background: linear-gradient(155deg, rgba(124, 106, 239, 0.13), rgba(14, 21, 31, 0.88));
+    border-color: rgba(167, 139, 250, 0.24);
+}
+
+body.theme-macos .video-stage:hover {
+    border-color: rgba(167, 139, 250, 0.48);
+}
+
+.video-ratio {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 11px;
+    overflow: hidden;
+    background: #060910;
+}
+
+.video-ratio iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.video-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-top: 0.7rem;
+    padding: 0 0.35rem;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: var(--clr-text-dim);
+}
+
+.video-caption span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.video-caption span i {
+    color: var(--article-accent);
+}
+
+.video-caption a.video-external-link {
+    color: var(--article-accent);
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.video-caption a.video-external-link:hover {
+    color: var(--clr-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* ==========================================================================
    TL;DR Summary Card
    ========================================================================== */
@@ -818,7 +906,7 @@ body.theme-macos .tldr-box,
     font-weight: 600;
 }
 
-.article-content a:not(.btn-primary-cta):not(.btn-secondary-cta):not(.store-btn):not(.action-badge):not(.install-badge):not(.toc-pill) {
+.article-content a:not(.btn-primary-cta):not(.btn-secondary-cta):not(.store-btn):not(.action-badge):not(.install-badge):not(.toc-pill):not(.video-external-link) {
     color: var(--clr-primary);
     text-decoration: underline;
     text-decoration-color: rgba(61, 220, 132, 0.42);
@@ -826,7 +914,7 @@ body.theme-macos .tldr-box,
     transition: color 0.2s, text-decoration-color 0.2s;
 }
 
-.article-content a:not(.btn-primary-cta):not(.btn-secondary-cta):not(.store-btn):not(.action-badge):not(.install-badge):not(.toc-pill):hover {
+.article-content a:not(.btn-primary-cta):not(.btn-secondary-cta):not(.store-btn):not(.action-badge):not(.install-badge):not(.toc-pill):not(.video-external-link):hover {
     color: #ffffff;
     text-decoration-color: #ffffff;
 }
@@ -2051,6 +2139,19 @@ footer.site-footer {
 
     .screenshot-grid--phones {
         grid-template-columns: 1fr;
+    }
+
+    .video-stage {
+        padding: 7px;
+        border-radius: 14px;
+    }
+
+    .video-ratio {
+        border-radius: 9px;
+    }
+
+    .video-caption {
+        font-size: 0.8rem;
     }
 
     .btn-primary-cta,
