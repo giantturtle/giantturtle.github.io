@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy for ALPyK Launcher | GiantTurtle Studio</title>
+    <meta name="description" content="Privacy Policy for ALPyK Launcher (Almost Like Physical Keyboard) Android home launcher and on-device search app by GiantTurtle Studio.">
+    <link rel="canonical" href="https://giant-turtle.com/alpyk-launcher-privacy-policy.html">
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/icon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#080d14">
+
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.68;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 28px 20px 56px;
+            background-color: #080d14;
+            color: #d8e2ee;
+        }
+        .container {
+            background-color: #0f1724;
+            border: 1px solid rgba(224, 240, 255, 0.1);
+            padding: 42px;
+            border-radius: 16px;
+            box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+        }
+        h1 {
+            color: #ffffff;
+            border-bottom: 3px solid #14b8a6;
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+        h2 {
+            color: #5eead4;
+            margin-top: 32px;
+            font-size: 1.25rem;
+        }
+        .last-updated {
+            color: #8fa1b8;
+            font-style: italic;
+            margin-bottom: 22px;
+        }
+        p, li {
+            color: #cdd8e6;
+        }
+        ul {
+            padding-left: 1.3rem;
+        }
+        li {
+            margin-bottom: 0.55rem;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.9em;
+            background: rgba(255, 255, 255, 0.06);
+            padding: 0.1em 0.38em;
+            border-radius: 5px;
+            color: #eef4fb;
+        }
+        a {
+            color: #5eead4;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer-nav {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 18px;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 14px;
+            }
+            .container {
+                padding: 24px 18px;
+            }
+            h1 {
+                font-size: 1.65rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for ALPyK Launcher</h1>
+        <p class="last-updated">Effective Date: December 8, 2026 &bull; Package ID: <code>com.gianturtle.alpyklauncher</code></p>
+
+        <h2>1. Overview &amp; Privacy by Design</h2>
+        <p>
+            ALPyK Launcher ("ALPyK", "we", "our", or "us") is a keyboard-first Android home launcher and on-device universal search application developed by Giant Turtle (GiantTurtle Studio).
+        </p>
+        <ul>
+            <li><strong>100% On-Device Indexing &amp; Search:</strong> Your search queries, installed apps, contacts, files, media, documents, preferences, hidden apps, protected items, and recent items stay strictly on your device.</li>
+            <li><strong>No Developer Servers:</strong> Giant Turtle does not operate any backend servers that collect, receive, transmit, or store your personal data or search history.</li>
+            <li><strong>No Ads, No Analytics, No Tracking:</strong> ALPyK Launcher contains zero advertising SDKs, zero third-party analytics SDKs, and zero telemetry or behavioral tracking.</li>
+        </ul>
+
+        <h2>2. Information Processed Locally on Your Device</h2>
+        <p>
+            To provide fast launcher and search functionality, ALPyK Launcher maintains local databases and preferences exclusively in your device's private app storage:
+        </p>
+        <ul>
+            <li><strong>Installed Apps &amp; Local Usage Counts:</strong> App names, package names, cached icons, and local click/recency counts used to rank search results and populate the App Drawer (<em>All Apps</em> and <em>Recents</em>) and the Recently Clicked Items bar.</li>
+            <li><strong>Contacts (Optional):</strong> If you grant Contacts permission, ALPyK Launcher indexes contact display names, photo URIs, and phone numbers locally so you can search contacts and launch call or SMS intents in your dialer or messaging app.</li>
+            <li><strong>Files, Media &amp; Documents (Optional):</strong> If you grant Storage / Media permissions, ALPyK Launcher indexes local file names, file paths, and MIME types (images, videos, audio, PDFs, text files, CSVs, Office/OpenDocument files, and eBooks) and caches thumbnails locally for search previews.</li>
+            <li><strong>Security &amp; Protected Items:</strong> When you protect individual files, apps, or contacts (an optional Pro feature), protected item identifiers are stored locally. Authentication uses Android's system <code>BiometricPrompt</code> or device screen lock when available. If no screen lock is configured, you may create an optional in-app PIN stored locally only as a salted <strong>SHA-256</strong> cryptographic hash (never plaintext). ALPyK Launcher never accesses or stores your biometric templates.</li>
+            <li><strong>Preferences &amp; Settings:</strong> Enabled plugins, layout choices, web search engine configuration, and hidden app lists are stored locally in Android <code>SharedPreferences</code>.</li>
+        </ul>
+
+        <h2>3. Permissions &amp; Why They Are Requested</h2>
+        <ul>
+            <li><code>QUERY_ALL_PACKAGES</code>: Required for a home screen launcher and app search engine to list, index, launch, and search installed apps and app shortcuts on your device. This list never leaves your device.</li>
+            <li><code>REQUEST_DELETE_PACKAGES</code>: Used only when you explicitly choose to uninstall an app from search results or the App Drawer.</li>
+            <li><code>READ_CONTACTS</code> (Optional): Used strictly on-device to index and search your contacts. You can skip or revoke it anytime.</li>
+            <li><strong>Storage &amp; Media Permissions</strong> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, and <code>MANAGE_EXTERNAL_STORAGE</code> &mdash; Optional): Used strictly on-device to index and search local media and documents, display local thumbnails, open files in your chosen app, or delete a file only when you explicitly confirm deletion.</li>
+            <li><code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code>: Used strictly on-device via Android's system prompt to authenticate access to Protected Items.</li>
+            <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and <code>com.android.vending.BILLING</code>: Merged into the app solely by the official <strong>Google Play Billing Library</strong> to process, verify, and restore the optional one-time <strong>Alpyk Pro</strong> in-app purchase. ALPyK Launcher's own code makes no independent network requests and never transmits your local data.</li>
+        </ul>
+
+        <h2>4. Google Play Billing (In-App Purchases)</h2>
+        <p>
+            ALPyK Launcher offers an optional one-time lifetime unlock (<strong>Alpyk Pro</strong>, product ID <code>alpyk_pro_features</code>) handled via <strong>Google Play Billing</strong>. Payment details and purchase records are processed directly by Google in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>. Giant Turtle never receives your payment credentials; the app only caches a local entitlement flag after Google Play confirms ownership so Pro features continue working offline.
+        </p>
+
+        <h2>5. Optional Web Search &amp; External Links</h2>
+        <p>
+            When you explicitly tap a Web Search result or external link, ALPyK Launcher opens the formatted URL in your selected web browser via an Android Intent. Until you tap a web search result, your search query is never sent anywhere. Once opened in your browser, your activity is governed by the privacy policy of that browser and search engine.
+        </p>
+
+        <h2>6. Data Sharing, Retention &amp; Deletion</h2>
+        <p>
+            Giant Turtle does not sell, rent, trade, or share your personal data with third parties. Because all indexed data resides locally on your device, you can clear recent items, unhide apps, remove item protection, rebuild the search index, revoke permissions in Android Settings, clear app storage, or uninstall the app at any time to permanently erase all local data.
+        </p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+            ALPyK Launcher is a general-purpose utility and home launcher not directed to children under 13. Because we collect no personal data on developer servers, we do not knowingly collect personal information from children.
+        </p>
+
+        <h2>8. Contact Us</h2>
+        <p>
+            If you have questions about this Privacy Policy or ALPyK Launcher's privacy practices, contact us at:<br>
+            <strong>Giant Turtle (GiantTurtle Studio)</strong><br>
+            Email: <a href="mailto:giant2turtle@gmail.com">giant2turtle@gmail.com</a><br>
+            Website: <a href="https://www.giant-turtle.com/">https://www.giant-turtle.com/</a>
+        </p>
+
+        <div class="footer-nav">
+            <a href="alpyk-launcher.html">&larr; Back to ALPyK Launcher</a>
+            <a href="index.html" style="color: #9eb0c3;">GiantTurtle Studio Apps</a>
+            <a href="privacy-policy.html" style="color: #9eb0c3;">Studio Privacy Policy</a>
+        </div>
+    </div>
+</body>
+</html>
